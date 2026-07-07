@@ -37,7 +37,7 @@ Deploy the *Udroid* engine and install the *Ubuntu Jammy* filesystem with *XFCE4
 
 ```bash
 # Fetch and run the official Udroid installer
-curl -L -o install.sh [https://raw.githubusercontent.com/udroid-rc/udroid-installer/main/install.sh](https://raw.githubusercontent.com/udroid-rc/udroid-installer/main/install.sh) && bash install.sh
+curl -L -o install.sh https://raw.githubusercontent.com/udroid-rc/udroid-installer/main/install.sh && bash install.sh
 
 # Install the optimized Ubuntu distribution
 udroid install jammy:xfce4
