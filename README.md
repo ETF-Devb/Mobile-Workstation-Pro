@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://images2.imgbox.com/22/46/JdJE2JMG_o.png" width="850" alt="Ubuntu on Android Preview" />
+  <img src="https://i.ytimg.com/vi/05V2sACyOkA/maxresdefault.jpg" width="850" alt="Ubuntu on Android Preview" />
 </p>
 
 ---
